@@ -1,0 +1,135 @@
+@prefix ex: <http://example.org/kg/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:behavioralReactionTo a owl:ObjectProperty ;
+    rdfs:label "behavioralReactionTo" ;
+    rdfs:domain ex:Behavior ;
+    rdfs:range ex:AutomaticThought .
+
+ex:copingResponseToBelief a owl:ObjectProperty ;
+    rdfs:label "copingResponseToBelief" ;
+    rdfs:domain ex:CopingStrategySet ;
+    rdfs:range ex:IntermediateBelief .
+
+ex:coreCategory a owl:ObjectProperty ;
+    rdfs:label "coreCategory" ;
+    rdfs:domain ex:ActiveCoreBelief ;
+    rdfs:range ex:CoreBeliefCategory .
+
+ex:externalId a owl:DatatypeProperty ;
+    rdfs:label "externalId" ;
+    rdfs:range xsd:string .
+
+ex:givesRiseTo a owl:ObjectProperty ;
+    rdfs:label "givesRiseTo" ;
+    rdfs:domain ex:IntermediateBelief ;
+    rdfs:range ex:AutomaticThought .
+
+ex:hasActiveCoreBelief a owl:ObjectProperty ;
+    rdfs:label "hasActiveCoreBelief" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:ActiveCoreBelief .
+
+ex:hasAutoThought a owl:ObjectProperty ;
+    rdfs:label "hasAutoThought" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:AutomaticThought .
+
+ex:hasBehavior a owl:ObjectProperty ;
+    rdfs:label "hasBehavior" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:Behavior .
+
+ex:hasBeliefItem a owl:ObjectProperty ;
+    rdfs:label "hasBeliefItem" ;
+    rdfs:domain ex:ActiveCoreBelief ;
+    rdfs:range ex:BeliefItem .
+
+ex:hasCopingStrategies a owl:ObjectProperty ;
+    rdfs:label "hasCopingStrategies" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:CopingStrategySet .
+
+ex:hasHistory a owl:ObjectProperty ;
+    rdfs:label "hasHistory" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:HistoryNarrative .
+
+ex:hasIntermediateBelief a owl:ObjectProperty ;
+    rdfs:label "hasIntermediateBelief" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:IntermediateBelief .
+
+ex:hasIntermediateBeliefDepression a owl:ObjectProperty ;
+    rdfs:label "hasIntermediateBeliefDepression" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:IntermediateBelief .
+
+ex:hasSituation a owl:ObjectProperty ;
+    rdfs:label "hasSituation" ;
+    rdfs:domain ex:CaseFormulation ;
+    rdfs:range ex:Situation .
+
+ex:inCategory a owl:ObjectProperty ;
+    rdfs:label "inCategory" ;
+    rdfs:domain ex:BeliefItem ;
+    rdfs:range ex:CoreBeliefCategory .
+
+ex:interpretsSituation a owl:ObjectProperty ;
+    rdfs:label "interpretsSituation" ;
+    rdfs:domain ex:AutomaticThought ;
+    rdfs:range ex:Situation .
+
+ex:isInfluencedBy a owl:ObjectProperty ;
+    rdfs:label "isInfluencedBy" ;
+    rdfs:domain ex:IntermediateBelief ;
+    rdfs:range ex:ActiveCoreBelief .
+
+ex:leadsToEmotion a owl:ObjectProperty ;
+    rdfs:label "leadsToEmotion" ;
+    rdfs:domain ex:AutomaticThought ;
+    rdfs:range ex:Emotion .
+
+ex:reinforcesBelief a owl:ObjectProperty ;
+    rdfs:label "reinforcesBelief" ;
+    rdfs:domain ex:AutomaticThought ;
+    rdfs:range ex:IntermediateBelief .
+
+ex:shapes a owl:ObjectProperty ;
+    rdfs:label "shapes" ;
+    rdfs:domain ex:HistoryNarrative ;
+    rdfs:range ex:ActiveCoreBelief .
+
+ex:text a owl:DatatypeProperty ;
+    rdfs:label "text" ;
+    rdfs:range xsd:string .
+
+ex:underlies a owl:ObjectProperty ;
+    rdfs:label "underlies" ;
+    rdfs:domain ex:ActiveCoreBelief ;
+    rdfs:range ex:IntermediateBelief .
+
+ex:Emotion a owl:Class .
+
+ex:Behavior a owl:Class .
+
+ex:BeliefItem a owl:Class .
+
+ex:CopingStrategySet a owl:Class .
+
+ex:CoreBeliefCategory a owl:Class .
+
+ex:HistoryNarrative a owl:Class .
+
+ex:Situation a owl:Class .
+
+ex:ActiveCoreBelief a owl:Class .
+
+ex:AutomaticThought a owl:Class .
+
+ex:IntermediateBelief a owl:Class .
+
+ex:CaseFormulation a owl:Class .
+
